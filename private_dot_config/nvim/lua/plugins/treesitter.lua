@@ -25,6 +25,7 @@ return {
       "python",
       "query",
       "regex",
+      "requirements",
       "rust",
       "terraform",
       "tmux",

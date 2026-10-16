@@ -1,6 +1,18 @@
 {
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.10.2",
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.11.4",
   "schemes" : [
+    {
+      "if" : {
+        "device" : {
+          "category" : "mouse"
+        }
+      },
+      "scrolling" : {
+        "reverse" : {
+          "vertical" : true
+        }
+      }
+    },
     {
       "buttons" : {
         "mappings" : [
@@ -117,6 +129,37 @@
           "productName" : "MX Anywhere 2",
           "serialNumber" : "A1FE65A002434E3E",
           "vendorID" : "0x46d"
+        }
+      },
+      "scrolling" : {
+        "reverse" : {
+          "vertical" : true
+        }
+      }
+    },
+    {
+      "if" : {
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0xc52b",
+          "productName" : "USB Receiver",
+          "vendorID" : "0x46d"
+        }
+      },
+      "scrolling" : {
+        "reverse" : {
+          "vertical" : true
+        }
+      }
+    },
+    {
+      "if" : {
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0x343a",
+          "productName" : "Aurora Corne rev1",
+          "serialNumber" : "DE6398C5A38B21210000000000000000",
+          "vendorID" : "0x8d1d"
         }
       },
       "scrolling" : {

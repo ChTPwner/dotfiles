@@ -8,9 +8,9 @@ style = "Block"
 unfocused_hollow = true
 
 [font]
-{{- if eq .chezmoi.os "darwin" -}}
+{{ if eq .chezmoi.os "darwin" -}}
 size = 12.0
-{{ else }}
+{{ else -}}
 size = 13.0
 {{- end }}
 

@@ -1,12 +1,8 @@
 theme = Catppuccin Mocha
 background-opacity = 0.8
+background-blur = macos-glass-clear
 maximize = true
-command = "/bin/zsh"
-{{ if eq .chezmoi.os "darwin" -}}
-window-decoration = true
-macos-option-as-alt = left
-{{ else -}}
 window-decoration = false
-{{ end -}}
+macos-option-as-alt = left
 font-family = "JetBrainsMonoNL Nerd Font Mono"
 font-size = 13.0

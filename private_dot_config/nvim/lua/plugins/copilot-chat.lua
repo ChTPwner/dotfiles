@@ -2,6 +2,7 @@ return {
   {
     "CopilotC-Nvim/CopilotChat.nvim",
     opts = {
+      model = "auto",
       -- Show help/prompts in a floating window or sidebar
       window = { layout = "vertical", width = 0.4 },
     },
